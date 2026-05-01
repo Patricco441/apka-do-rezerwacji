@@ -1,0 +1,9 @@
+{
+  "extends": "../config/tsconfig/package.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": ".",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts", "drizzle.config.ts"]
+}

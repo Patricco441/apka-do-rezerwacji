@@ -1,0 +1,23 @@
+{
+  "name": "@booking-saas/db",
+  "version": "0.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "drizzle.config.ts"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint src drizzle.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node -e \"console.log('No tests yet for @booking-saas/db')\""
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.5",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "@booking-saas/config": "workspace:*",
+    "@types/node": "^24.3.1",
+    "drizzle-kit": "^0.31.4"
+  }
+}

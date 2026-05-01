@@ -1,0 +1,13 @@
+{
+  "name": "@booking-saas/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./eslint/base": "./eslint/base.mjs",
+    "./prettier/base": "./prettier/base.mjs",
+    "./tsconfig/base": "./tsconfig/base.json",
+    "./tsconfig/node": "./tsconfig/node.json",
+    "./tsconfig/package": "./tsconfig/package.json",
+    "./tsconfig/nextjs": "./tsconfig/nextjs.json"
+  }
+}
